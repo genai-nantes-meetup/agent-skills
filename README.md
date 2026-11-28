@@ -41,6 +41,7 @@ Upload menus change often. Check OpenAI's current skills documentation if a labe
 
 | Skill | Purpose |
 | ----- | ------- |
+| [canva-deck-from-image-bank](skills/canva-deck-from-image-bank/SKILL.md) | Write and design a slide deck in Canva from any source (deck, conversation, meeting, voice note, knowledge base, web) and a Canva image bank, with a fixed legibility rule system |
 | [midjourney-prompt-creator](skills/midjourney-prompt-creator/SKILL.md) | Build Midjourney prompts for event visuals (poster, kakemono, banners, lanyard) in each event's fixed art direction |
 
 ## Contribute
